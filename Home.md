@@ -4,15 +4,15 @@ Welcome to the JournalApp wiki!
 The Journal App is a simple application that allows users to write journal entries, tag those journal entries, and then read them at a later date. The users can also search by those keywords. 
 
 The first page a user is brought to is the Login/Register page. Here a user either logs on or registers for a new account: 
-![Login Page](https://www.dropbox.com/s/6iw7fvkjsqczm1j/Screenshot%20from%202015-12-09%2016%3A00%3A32.png?dl=0)
+![Login Page](https://photos-4.dropbox.com/t/2/AAAE5x5uGvxDWkePHGki4w1iS6HvRYAn-ZB-6u1VaEkeaw/12/36749190/png/32x32/1/_/1/2/Screenshot%20from%202015-12-09%2016%3A00%3A32.png/EK-0-hsY6YgPIAIoAg/WJfYm9BQPkY7zK3G4DcAAUEWBqtMMfPpGicNXQ_PRlo?size=1024x768&size_mode=3)
 
 After that they are brought to a page where they can view their journal entries or search for more entries. You can only search by one keyword at a time. To search simply enter the keyword precisely as it was spelled and capitalized when you created the journal entry and hit search. This will show all journal entries that match that search criteria:
 
-![Filtered Entries](https://www.dropbox.com/s/dx90kztx3z4hpqu/Screenshot%20from%202015-12-09%2016%3A04%3A32.png?dl=0)
+![Filtered Entries](https://photos-2.dropbox.com/t/2/AACnNfT9kjNITnbNuqJ3PC3MkXhmVXrEpK0hZOGZuFtqTw/12/36749190/png/32x32/1/_/1/2/Screenshot%20from%202015-12-09%2016%3A04%3A32.png/EK-0-hsY6YgPIAIoAg/TcVFo3m48PwD70-upYdiJBHxg0yGHX244TB8c8i7zE0?size=1024x768&size_mode=3)
 
 On the create journal page you give each entry a title and then the text of the entry. To assign keywords simply enter a comma separated list of each keyword. For example "cat, john, baby" would result in the three keywords "cat", "john" and "baby" once you hit create the journal entry is recorded and the user is redirected to the journals page. 
 
-![Create Journal Page](https://www.dropbox.com/s/yzc0o3ulawb4o67/Screenshot%20from%202015-12-09%2016%3A07%3A28.png?dl=0)
+![Create Journal Page](https://photos-3.dropbox.com/t/2/AAD6yeu_K9zB4spoD7kyuTLDiM49fD8wieVy2XHbkuEedQ/12/36749190/png/32x32/3/1449720000/0/2/Screenshot%20from%202015-12-09%2016%3A07%3A28.png/EK-0-hsY6YgPIAIoAg/TwW0LrJR_zEcFc2sth8wfXEzsjiCLVlDN9mHTGjZv3o?size_mode=3&size=1024x768)
 
 
 # Database Schema
