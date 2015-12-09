@@ -21,20 +21,20 @@ On the create journal page you give each entry a title and then the text of the 
 Our DB layout:
 2 Collections
 
-User: (each collection automatically gives it an id number)
-	_id: Int //PK
-	username: String
-	password: String
+`User: (each collection automatically gives it an id number)`
+	`_id: Int //PK`
+	`username: String`
+	`password: String`
 
 
-var entrySchema = new Schema({
-	_id : Int //PK
-	user: {type: ObjectId, ref: 'users'}, //FK
-	day: {type: Date, default: Date.now},
-	text: String, 
-	keywords: [String],
-	title: String
-});
+`var entrySchema = new Schema({`
+	`_id : Int //PK`
+	`user: {type: ObjectId, ref: 'users'}, //FK`
+	`day: {type: Date, default: Date.now},`
+	`text: String, `
+	`keywords: [String],`
+	`title: String`
+`});`
 
 So for each users many entries can be tied to it simply by storing its primary key as a foreign key. This represents an optimal one-to-many relationship.
 # Future Work
